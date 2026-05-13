@@ -1,0 +1,25 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/backup-*
+wp-content/plugins/*/
+wp-content/themes/*/
+!wp-content/themes/twentytwentyfour/
+!wp-content/themes/twentytwentythree/
+
+# Sensitive
+.env
+.env.local
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
